@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="تصاميم 3D احترافية للشقق والديكورات الداخلية - مهندس تصميم داخلي ومعماري">
+    <meta name="keywords" content="تصميم داخلي, 3D, ديكور, شقق, معماري, 3ds Max">
+    <title>دار للتصميم | تصميم داخلي ومعماري</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+</head>
+<body class="home-reference">
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <div class="loader-logo">
+                <span class="logo-icon"><i class="fas fa-cube"></i></span>
+            </div>
+            <div class="loader-bar">
+                <div class="loader-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursorFollower"></div>
+
+    <header class="header">
+        <div class="container">
+            <nav class="navbar ref-navbar">
+                <div class="logo" data-scroll>
+                    <div class="logo-icon-wrapper">
+                        <img src="https://img.icons8.com/ios/100/C7A252/architecture.png" alt="Logo" class="main-logo-img">
+                    </div>
+                    <div class="ref-branding">
+                        <span class="logo-text">AL-MIMAR</span>
+                        <small>ARCHITECTS & ENGINEERS</small>
+                    </div>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="active">الرئيسية</a></li>
+                    <li><a href="portfolio.html">مشاريعنا</a></li>
+                    <li><a href="services.html">خدماتنا</a></li>
+                    <li><a href="about.html">من نحن</a></li>
+                    <li><a href="blog.html">مدونتنا</a></li>
+                    <li><a href="contact.html">اتصل بنا</a></li>
+                </ul>
+                <div class="ref-actions">
+                    <button class="lang-chip" type="button">EN</button>
+                    <a href="contact.html" class="btn btn-primary ref-cta-btn">احجز استشارتك</a>
+                </div>
+                <button class="mobile-menu-btn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="reference-main">
+        <section class="hero-split">
+            <div class="hero-left">
+                <div class="hero-content-wrapper">
+                    <div class="hero-text-section">
+                        <h1 class="hero-title" data-content="hero-title">نصمم لك إرثاً معمارياً<br>يعيش للأجيال.</h1>
+                        <p class="hero-subtitle" data-content="hero-subtitle">أعلى معايير الدقة الهندسية والفخامة الكلاسيكية..</p>
+                        <div class="slider-dots">
+                            <span class="dot active"></span>
+                            <span class="dot"></span>
+                            <span class="dot"></span>
+                            <span class="dot"></span>
+                        </div>
+                    </div>
+
+                    <div class="why-us-section">
+                        <h2 class="section-title-small">لماذا نحن؟</h2>
+                        <div class="why-us-grid">
+                            <div class="why-us-item">
+                                <div class="why-icon">
+                                    <img src="https://img.icons8.com/ios/100/C7A252/drawing.png" alt="design">
+                                </div>
+                                <h3>تصميم هندسي دقيق</h3>
+                                <p>تصميم هندسي دقيق ومدروس يعيش للأجيال..</p>
+                            </div>
+                            <div class="why-us-item">
+                                <div class="why-icon">
+                                    <img src="https://img.icons8.com/ios/100/C7A252/camera.png" alt="render">
+                                </div>
+                                <h3>رندر واقعي 8K</h3>
+                                <p>رندر واقعي 8K يبرز أدق التفاصيل التي تحاكي الطبيعة..</p>
+                            </div>
+                            <div class="why-us-item">
+                                <div class="why-icon">
+                                    <img src="https://img.icons8.com/ios/100/C7A252/construction-worker.png" alt="supervision">
+                                </div>
+                                <h3>إشراف احترافي (PMP)</h3>
+                                <p>إشراف احترافي (PMP) إلى الفخامة المرجوة..</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="featured-projects-section">
+                        <div class="section-header-inline">
+                            <h2 class="section-title-small">مشاريع مميزة</h2>
+                            <div class="project-nav">
+                                <button class="nav-btn prev"><i class="fas fa-chevron-right"></i></button>
+                                <button class="nav-btn next"><i class="fas fa-chevron-left"></i></button>
+                            </div>
+                        </div>
+                        <div class="projects-mini-grid">
+                            <div class="project-mini-card">
+                                <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=400" alt="Project 1">
+                            </div>
+                            <div class="project-mini-card">
+                                <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=400" alt="Project 2">
+                            </div>
+                            <div class="project-mini-card">
+                                <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=400" alt="Project 3">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-right">
+                <div class="hero-image-container">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200" alt="Classical Building" class="hero-main-img">
+                    <div class="slider-dots-vertical">
+                        <span class="dot active"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-section-new">
+            <div class="container">
+                <div class="contact-grid-new">
+                    <div class="contact-form-wrapper">
+                        <form class="contact-form-minimal">
+                            <div class="form-group">
+                                <input type="text" placeholder="الاسم" class="form-input">
+                            </div>
+                            <div class="form-group">
+                                <input type="email" placeholder="البريد" class="form-input">
+                            </div>
+                            <div class="form-group">
+                                <textarea placeholder="الموضوع" class="form-input"></textarea>
+                            </div>
+                        </form>
+                    </div>
+                    <div class="contact-map-wrapper">
+                        <div class="map-placeholder">
+                            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d463879.2652646274!2d46.48344165681596!3d24.72572111306385!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e2f03890d874173%3A0xa6003113d056a508!2sRiyadh%20Saudi%20Arabia!5e0!3m2!1sen!2seg!4v1713000000000!5m2!1sen!2seg" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                        </div>
+                    </div>
+                    <div class="contact-info-wrapper">
+                        <h2 class="contact-title">تواصل معنا</h2>
+                        <ul class="contact-list-minimal">
+                            <li><i class="fas fa-map-marker-alt"></i> الرياض، المملكة العربية السعودية</li>
+                            <li><i class="fas fa-phone-alt"></i> +966 50 000 0000</li>
+                            <li><i class="fas fa-envelope"></i> info@almimar.com</li>
+                        </ul>
+                        <div class="social-icons-minimal">
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer-minimal">
+        <div class="container">
+            <div class="footer-bottom-new">
+                <p>© 2026 AL-MIMAR. جميع الحقوق محفوظة</p>
+                <div class="footer-logo-small">
+                    <a href="admin.html" style="text-decoration: none; color: inherit;"><span>AL-MIMAR</span></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/966500000000" target="_blank" class="whatsapp-float" data-hover>
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

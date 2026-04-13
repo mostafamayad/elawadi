@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="تواصل مع مهندس التصميم الداخلي - واتساب، اتصال، نموذج تواصل">
+    <title>تواصل معنا | دار للتصميم</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+</head>
+<body>
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <div class="loader-logo">
+                <span class="logo-icon"><i class="fas fa-cube"></i></span>
+            </div>
+            <div class="loader-bar">
+                <div class="loader-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursorFollower"></div>
+
+    <header class="header">
+        <div class="container">
+            <nav class="navbar ref-navbar">
+                <div class="logo" data-scroll>
+                    <div class="logo-icon-wrapper">
+                        <img src="https://img.icons8.com/ios/100/C7A252/architecture.png" alt="Logo" class="main-logo-img">
+                    </div>
+                    <div class="ref-branding">
+                        <span class="logo-text">AL-MIMAR</span>
+                        <small>ARCHITECTS & ENGINEERS</small>
+                    </div>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="portfolio.html">مشاريعنا</a></li>
+                    <li><a href="services.html">خدماتنا</a></li>
+                    <li><a href="about.html">من نحن</a></li>
+                    <li><a href="blog.html">مدونتنا</a></li>
+                    <li><a href="contact.html" class="active">اتصل بنا</a></li>
+                </ul>
+                <div class="ref-actions">
+                    <button class="lang-chip" type="button">EN</button>
+                    <a href="contact.html" class="btn btn-primary ref-cta-btn">احجز استشارتك</a>
+                </div>
+                <button class="mobile-menu-btn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="gradient-bg"></div>
+        <div class="page-header-overlay"></div>
+        <div class="container">
+            <h1 data-scroll>تواصل معنا</h1>
+            <p data-scroll>أنا هنا لمساعدتك في تحقيق رؤيتك</p>
+        </div>
+    </section>
+
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info-wrapper" data-scroll>
+                    <div class="contact-intro">
+                        <h2>لنتحادث</h2>
+                        <p>هل لديك مشروع في ذهنك؟ أو تريد استشارة مجانية؟ تواصل معي بأي طريقة تناسبك.</p>
+                    </div>
+
+                    <div class="contact-methods">
+                        <a href="tel:+966500000000" class="contact-method" data-hover>
+                            <div class="method-icon">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div class="method-info">
+                                <span class="method-label">اتصل بي</span>
+                                <span class="method-value">+966 50 000 0000</span>
+                            </div>
+                        </a>
+
+                        <a href="https://wa.me/966500000000" target="_blank" class="contact-method whatsapp" data-hover>
+                            <div class="method-icon">
+                                <i class="fab fa-whatsapp"></i>
+                            </div>
+                            <div class="method-info">
+                                <span class="method-label">واتساب</span>
+                                <span class="method-value">+966 50 000 0000</span>
+                            </div>
+                        </a>
+
+                        <a href="mailto:info@darmalldesign.com" class="contact-method" data-hover>
+                            <div class="method-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="method-info">
+                                <span class="method-label">راسلني</span>
+                                <span class="method-value">info@darmalldesign.com</span>
+                            </div>
+                        </a>
+                    </div>
+
+                    <div class="social-section">
+                        <h3>تابعني على</h3>
+                        <div class="social-links">
+                            <a href="#" class="social-link" data-hover><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" class="social-link" data-hover><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="social-link" data-hover><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="social-link" data-hover><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper" data-scroll>
+                    <form class="contact-form" id="contactForm">
+                        <h3>أرسل رسالة</h3>
+                        <p>املأ النموذج وسيتم الرد عليك خلال 24 ساعة</p>
+
+                        <div class="form-group">
+                            <label for="name">الاسم الكامل</label>
+                            <input type="text" id="name" name="name" required placeholder="أدخل اسمك الكامل">
+                            <i class="fas fa-user"></i>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">رقم الهاتف</label>
+                            <input type="tel" id="phone" name="phone" required placeholder="05xxxxxxxx">
+                            <i class="fas fa-phone"></i>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="projectType">نوع المشروع</label>
+                            <select id="projectType" name="projectType" required>
+                                <option value="">اختر نوع المشروع</option>
+                                <option value="apartment">تصميم شقة</option>
+                                <option value="room">تصميم غرفة</option>
+                                <option value="kitchen">تصميم مطبخ</option>
+                                <option value="facade">تصميم واجهة</option>
+                                <option value="other">أخرى</option>
+                            </select>
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">تفاصيل المشروع</label>
+                            <textarea id="message" name="message" rows="5" required placeholder="اكتب تفاصيل مشروعك..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block" data-hover>
+                            <i class="fas fa-paper-plane"></i> إرسال الرسالة
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta">
+        <div class="gradient-bg-cta"></div>
+        <div class="container">
+            <div class="cta-content" data-scroll>
+                <h2>جاهز لتحويل حلمك إلى واقع؟</h2>
+                <p>تواصل معي الآن واحصل على استشارة مجانية لمشروعك</p>
+                <div class="cta-buttons">
+                    <a href="https://wa.me/966500000000" target="_blank" class="btn btn-whatsapp" data-hover>
+                        <i class="fab fa-whatsapp"></i> واتساب
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer-minimal">
+        <div class="container">
+            <div class="footer-bottom-new">
+                <p>© 2026 AL-MIMAR. جميع الحقوق محفوظة</p>
+                <div class="footer-logo-small">
+                    <a href="admin.html" style="text-decoration: none; color: inherit;"><span>AL-MIMAR</span></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/966500000000" target="_blank" class="whatsapp-float" data-hover>
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

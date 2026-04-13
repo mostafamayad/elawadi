@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="معرض أعمال تصاميم 3D للشقق والديكورات الداخلية">
+    <title>معرض الأعمال | دار للتصميم</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+</head>
+<body>
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <div class="loader-logo">
+                <span class="logo-icon"><i class="fas fa-cube"></i></span>
+            </div>
+            <div class="loader-bar">
+                <div class="loader-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursorFollower"></div>
+
+    <header class="header">
+        <div class="container">
+            <nav class="navbar ref-navbar">
+                <div class="logo" data-scroll>
+                    <div class="logo-icon-wrapper">
+                        <img src="https://img.icons8.com/ios/100/C7A252/architecture.png" alt="Logo" class="main-logo-img">
+                    </div>
+                    <div class="ref-branding">
+                        <span class="logo-text">AL-MIMAR</span>
+                        <small>ARCHITECTS & ENGINEERS</small>
+                    </div>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="portfolio.html" class="active">مشاريعنا</a></li>
+                    <li><a href="services.html">خدماتنا</a></li>
+                    <li><a href="about.html">من نحن</a></li>
+                    <li><a href="blog.html">مدونتنا</a></li>
+                    <li><a href="contact.html">اتصل بنا</a></li>
+                </ul>
+                <div class="ref-actions">
+                    <button class="lang-chip" type="button">EN</button>
+                    <a href="contact.html" class="btn btn-primary ref-cta-btn">احجز استشارتك</a>
+                </div>
+                <button class="mobile-menu-btn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="gradient-bg"></div>
+        <div class="page-header-overlay"></div>
+        <div class="container">
+            <h1 data-scroll>معرض الأعمال</h1>
+            <p data-scroll>استعرض مجموعة من أفضل تصاميمنا 3D</p>
+        </div>
+    </section>
+
+    <section class="portfolio-section">
+        <div class="container">
+            <div class="portfolio-filter" data-scroll>
+                <button class="filter-btn active" data-filter="all" data-hover>الكل</button>
+                <button class="filter-btn" data-filter="apartment" data-hover>شقق</button>
+                <button class="filter-btn" data-filter="kitchen" data-hover>مطابخ</button>
+                <button class="filter-btn" data-filter="bedroom" data-hover>غرف نوم</button>
+                <button class="filter-btn" data-filter="reception" data-hover>ريسبشن</button>
+                <button class="filter-btn" data-filter="bathroom" data-hover>حمامات</button>
+                <button class="filter-btn" data-filter="facade" data-hover>واجهات</button>
+            </div>
+
+            <div class="portfolio-grid portfolio-grid-full">
+                <!-- Content loaded dynamically from content.json -->
+            </div>
+        </div>
+    </section>
+
+    <section class="cta">
+        <div class="gradient-bg-cta"></div>
+        <div class="container">
+            <div class="cta-content" data-scroll>
+                <h2>لديك مشروع في ذهنك؟</h2>
+                <p>تواصل معي الآن لنناقش تفاصيل مشروعك ونحول فكرتك إلى واقع</p>
+                <a href="contact.html" class="btn btn-primary" data-hover>ابدأ مشروعك</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer-minimal">
+        <div class="container">
+            <div class="footer-bottom-new">
+                <p>© 2026 AL-MIMAR. جميع الحقوق محفوظة</p>
+                <div class="footer-logo-small">
+                    <a href="admin.html" style="text-decoration: none; color: inherit;"><span>AL-MIMAR</span></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/966500000000" target="_blank" class="whatsapp-float" data-hover>
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
